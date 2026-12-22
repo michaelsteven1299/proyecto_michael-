@@ -1,2 +1,2 @@
 fecha_actualizacion,precio_oro_cop_hoy,precio_oro_cop_predicho_manana,retorno_predicho_manana_pct,fecha_objetivo,error_abs_promedio_pct,aciertos_direccion_pct,predicciones_evaluadas,modelo_campeon,mejora_rmse_vs_referencia_pct
-2026-12-19 01:02 UTC,1178264.6661932617,1166682.2143216587,-0.9830093529854824,2026-12-21,1.9161305512559377,61.627906976744185,86,Linear Regression,4.507882970306783
+2026-12-22 03:03 UTC,1109575.5684409216,1122927.0237238752,1.2032939137001504,2026-12-22,1.9513099139344603,62.5,88,Linear Regression,4.595192278176195
